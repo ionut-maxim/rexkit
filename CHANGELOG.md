@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.3](https://github.com/ionut-maxim/rexkit/compare/v0.5.2...v0.5.3) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** update github.com/charmbracelet/ultraviolet digest to 39a2990 ([#33](https://github.com/ionut-maxim/rexkit/issues/33)) ([316fa55](https://github.com/ionut-maxim/rexkit/commit/316fa551c3a4e39d2dbb197c4c22b293397cafdc))
+
 ## [0.5.2](https://github.com/ionut-maxim/rexkit/compare/v0.5.1...v0.5.2) (2026-12-02)
 
 
